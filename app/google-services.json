@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "712653123105",
+    "project_id": "sametdundardestanteknoloji",
+    "storage_bucket": "sametdundardestanteknoloji.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712653123105:android:f5bf00f0cd742a5fde3d60",
+        "android_client_info": {
+          "package_name": "com.bilisimiz.sametdundardestanteknoloji"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpr7qNYx0U_7xORN4zxC_3mAZVsFEB_vE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
